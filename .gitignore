@@ -1,0 +1,21 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+logs/
+*.log
+application-local.yml
+任务时间线.xlsx
+
+# asciinema demo artifacts (local-only; demo.gif is force-added when publishing in Week 7)
+demo.cast
+demo.gif
+
+# Local listing/build artifacts (not part of the open-source repo)
+*.zip
+cover.html
+cover.png
+thumbnail.html
+thumbnail.png
